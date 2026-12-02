@@ -24,7 +24,7 @@ export function Hero() {
             <CtaLink />
             <a
               href="#how"
-              className="rounded-sm px-2 py-[18px] text-[17px] leading-tight font-semibold underline decoration-mist/40 underline-offset-[5px]"
+              className="rounded-sm py-[18px] pr-2 text-[17px] leading-tight font-semibold underline decoration-mist/40 underline-offset-[5px] min-[480px]:pl-2"
             >
               See how it works
             </a>
