@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-spruce-900: #0f3d35;
+  --color-spruce-700: #1f5c4f;
+  --color-mist: #e9efec;
+  --color-mist-muted: #a9bdb6;
+  --color-teal: #7cc4b4;
+  --color-gold: #e3b04b;
+  --color-pot-tax: #d9a441;
+  --color-pot-tax-ink: #7a5a12;
+  --color-pot-spend: #4c6fd8;
+  --color-pot-spend-ink: #3553b8;
+  --color-fog: #f3f5f7;
+  --color-ink: #14212b;
+  --color-slate: #5b6875;
+  --color-line: #dde3e8;
+  --color-line-strong: #cbd3db;
+  --color-gold-ink: #4a3a12;
+  --color-ink-muted: #b9c3cc;
+  --color-ink-line: #3a4956;
+  --color-phone: #0b0e11;
+  --color-phone-button: #1b1f24;
+  --color-pot-track: #eef1f4;
+}
+
+@theme inline {
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
+}
+
+@utility page-container {
+  margin-inline: auto;
+  max-width: 1288px;
+  padding-inline: 24px;
+}
+
+@layer base {
+  :root {
+    --focus-ring: var(--color-ink);
+    --header-height: 88px;
+
+    @media (min-width: 760px) {
+      --header-height: 98px;
+    }
+  }
+
+  .on-dark {
+    --focus-ring: var(--color-gold);
+  }
+
+  body {
+    background: var(--color-fog);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+  }
+}
